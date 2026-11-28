@@ -1,0 +1,16 @@
+[
+    {
+        "evidence_id": "EV001",
+        "case_id": "CASE001",
+        "filename": "sample_evidence.txt",
+        "file_size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+        "evidence_id": "EV002",
+        "case_id": "CASE002",
+        "filename": "laptop_log.txt",
+        "file_size": 127,
+        "sha256": "55035f33c8721a2b0b47cd9396dec80a1ac9420004cb43c0e51b04fc61e6749e"
+    }
+]

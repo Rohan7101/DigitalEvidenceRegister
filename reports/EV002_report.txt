@@ -1,0 +1,17 @@
+DIGITAL EVIDENCE CUSTODY REPORT
+===============================
+
+Evidence ID: EV002
+Case ID: CASE002
+Filename: laptop_log.txt
+File Size: 127 bytes
+SHA-256: 55035f33c8721a2b0b47cd9396dec80a1ac9420004cb43c0e51b04fc61e6749e
+
+CUSTODY HISTORY
+---------------
+
+Transfer 1
+Given By: Amit Sharma
+Received By: Neha Patil
+Date/Time: 2026-11-28T00:20:40
+Purpose: Submitted for forensic examination

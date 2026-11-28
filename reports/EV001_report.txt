@@ -1,0 +1,17 @@
+DIGITAL EVIDENCE CUSTODY REPORT
+===============================
+
+Evidence ID: EV001
+Case ID: CASE001
+Filename: sample_evidence.txt
+File Size: 0 bytes
+SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+CUSTODY HISTORY
+---------------
+
+Transfer 1
+Given By: Officer A
+Received By: Examiner B
+Date/Time: 2026-11-13T23:04:08
+Purpose: Forensic examination

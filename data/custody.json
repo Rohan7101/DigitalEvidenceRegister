@@ -1,0 +1,16 @@
+[
+    {
+        "evidence_id": "EV001",
+        "given_by": "Officer A",
+        "received_by": "Examiner B",
+        "timestamp": "2026-11-13T23:04:08",
+        "purpose": "Forensic examination"
+    },
+    {
+        "evidence_id": "EV002",
+        "given_by": "Amit Sharma",
+        "received_by": "Neha Patil",
+        "timestamp": "2026-11-28T00:20:40",
+        "purpose": "Submitted for forensic examination"
+    }
+]
