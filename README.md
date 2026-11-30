@@ -128,6 +128,7 @@ The project uses Python's standard SHA-256 implementation rather than relying on
 ![alt text](image-4.png)
 
 ![alt text](image-5.png)
+
 ## 12. Conclusion
 
 The project demonstrates Python programming concepts including functions, file handling, JSON storage, exception handling, hashing, loops, conditional statements, and automated testing.
